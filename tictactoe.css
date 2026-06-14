@@ -1,0 +1,21 @@
+.cell{
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    box-shadow: 0 0 0 2px #d1d1d1;
+    line-height: 100px;
+    font-size: 60px;
+    text-align: center
+}
+#gameContainer{
+    text-align: center;
+    font-family: "Permanent Marker", cursive;
+}
+
+#cellContainer{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 300px;
+    margin: auto
+}
